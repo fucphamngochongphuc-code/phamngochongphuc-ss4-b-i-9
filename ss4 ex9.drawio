@@ -1,0 +1,85 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36" version="28.2.3">
+  <diagram name="Trang-1" id="vw4o8tR85zUwvRYQFxEt">
+    <mxGraphModel dx="966" dy="1704" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" background="#67AB9F" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="62G0XhsbumMoStP5gNT8-212" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="62G0XhsbumMoStP5gNT8-1" target="62G0XhsbumMoStP5gNT8-209">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="62G0XhsbumMoStP5gNT8-1" value="&lt;h3&gt;bắt đầu&lt;/h3&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#000000;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="320" y="-370" width="110" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="62G0XhsbumMoStP5gNT8-207" value="&lt;h3&gt;kết thúc&lt;/h3&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#D5E8D4;" vertex="1" parent="1">
+          <mxGeometry x="60" y="-70" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="62G0XhsbumMoStP5gNT8-262" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="62G0XhsbumMoStP5gNT8-209" target="62G0XhsbumMoStP5gNT8-251">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="62G0XhsbumMoStP5gNT8-209" value="input A,B,C" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#d0cee2;strokeColor=#56517e;" vertex="1" parent="1">
+          <mxGeometry x="305" y="-260" width="140" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="62G0XhsbumMoStP5gNT8-276" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="62G0XhsbumMoStP5gNT8-251" target="62G0XhsbumMoStP5gNT8-275">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="62G0XhsbumMoStP5gNT8-251" value="delta=b^2-4ac" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fad7ac;strokeColor=#b46504;" vertex="1" parent="1">
+          <mxGeometry x="315" y="-160" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="62G0XhsbumMoStP5gNT8-278" value="có" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="62G0XhsbumMoStP5gNT8-275" target="62G0XhsbumMoStP5gNT8-277">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="62G0XhsbumMoStP5gNT8-283" value="không" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="62G0XhsbumMoStP5gNT8-275" target="62G0XhsbumMoStP5gNT8-282">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="62G0XhsbumMoStP5gNT8-275" value="delta&amp;lt;0?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#b0e3e6;strokeColor=#0e8088;" vertex="1" parent="1">
+          <mxGeometry x="335" y="-70" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="62G0XhsbumMoStP5gNT8-279" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="62G0XhsbumMoStP5gNT8-277" target="62G0XhsbumMoStP5gNT8-207">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="62G0XhsbumMoStP5gNT8-277" value="in vô nghiệm" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#d0cee2;strokeColor=#56517e;" vertex="1" parent="1">
+          <mxGeometry x="195" y="-60" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="62G0XhsbumMoStP5gNT8-281" value="&lt;h3&gt;kết thúc&lt;/h3&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#D5E8D4;" vertex="1" parent="1">
+          <mxGeometry x="315" y="410" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="62G0XhsbumMoStP5gNT8-286" value="có" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="62G0XhsbumMoStP5gNT8-282" target="62G0XhsbumMoStP5gNT8-284">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="62G0XhsbumMoStP5gNT8-292" value="không" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="62G0XhsbumMoStP5gNT8-282" target="62G0XhsbumMoStP5gNT8-288">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="62G0XhsbumMoStP5gNT8-282" value="delta=0?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#b0e3e6;strokeColor=#0e8088;" vertex="1" parent="1">
+          <mxGeometry x="335" y="40" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="62G0XhsbumMoStP5gNT8-287" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="62G0XhsbumMoStP5gNT8-284" target="62G0XhsbumMoStP5gNT8-285">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="62G0XhsbumMoStP5gNT8-284" value="x=-b/2a&amp;nbsp;&lt;div&gt;in x&lt;/div&gt;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#d0cee2;strokeColor=#56517e;" vertex="1" parent="1">
+          <mxGeometry x="185" y="50" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="62G0XhsbumMoStP5gNT8-285" value="&lt;h3&gt;kết thúc&lt;/h3&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#D5E8D4;" vertex="1" parent="1">
+          <mxGeometry x="40" y="40" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="62G0XhsbumMoStP5gNT8-293" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="62G0XhsbumMoStP5gNT8-288" target="62G0XhsbumMoStP5gNT8-289">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="62G0XhsbumMoStP5gNT8-288" value="delta &amp;gt;0" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fad7ac;strokeColor=#b46504;" vertex="1" parent="1">
+          <mxGeometry x="315" y="160" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="62G0XhsbumMoStP5gNT8-294" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="62G0XhsbumMoStP5gNT8-289" target="62G0XhsbumMoStP5gNT8-291">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="62G0XhsbumMoStP5gNT8-289" value="x1=(-b + √delta)/(2a)&amp;nbsp;&lt;div&gt;x2=&amp;nbsp;(-b - √delta)/(2a)&amp;nbsp;&lt;br&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fad7ac;strokeColor=#b46504;" vertex="1" parent="1">
+          <mxGeometry x="315" y="240" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="62G0XhsbumMoStP5gNT8-295" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="62G0XhsbumMoStP5gNT8-291" target="62G0XhsbumMoStP5gNT8-281">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="62G0XhsbumMoStP5gNT8-291" value="in x1,x2" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#d0cee2;strokeColor=#56517e;" vertex="1" parent="1">
+          <mxGeometry x="315" y="320" width="120" height="60" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
